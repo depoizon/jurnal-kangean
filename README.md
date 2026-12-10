@@ -1,6 +1,12 @@
 # Jurnal Kangean
 
-Portal jurnal, informasi, wisata, dan peta 3D interaktif untuk Kepulauan Kangean. Lingkungan pulau dibuat sebagai geometri WebGL prosedural—bukan foto datar atau parallax—menggunakan React Three Fiber dan Three.js.
+Portal jurnal, informasi, wisata, dan peta 3D interaktif untuk Kepulauan Kangean. Peta menampilkan geometri pulau yang dibuat secara prosedural dengan React Three Fiber dan Three.js.
+
+## Tampilan hasil
+
+![Beranda Jurnal Kangean dengan navigasi, tombol Jelajah 3D, dan pulau di atas laut](docs/preview.webp)
+
+Cuplikan menampilkan bagian pembuka dan peta pulau. Gunakan **Jelajah 3D** untuk membuka pengalaman peta. Menu seperti Wisata, Kuliner, Budaya, dan Berita menampilkan konten jurnal. Entri contoh di `data/` bisa diganti dengan konten terverifikasi.
 
 ## Menjalankan proyek
 
